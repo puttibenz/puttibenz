@@ -1,6 +1,6 @@
 # Hi, I'm Puttimej Prasomsin 👋
 
-**Applied Mathematics undergraduate at KMITL (GPAX 3.63)** focused on **Data Science, Machine Learning Engineering, NLP, and Multi-Agent AI**.  
+**Applied Mathematics undergraduate at KMITL (GPAX 3.63)** focused on **Data Science, Machine Learning Engineering, Hybrid RAG/LLMs, NLP, and Multi-Agent AI**.  
 I enjoy turning real-world data and mathematical modeling into tested, containerized, and deployable systems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-puttimej-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/puttimej)
@@ -12,6 +12,7 @@ I enjoy turning real-world data and mathematical modeling into tested, container
 
 | Project | Domain & Stack | Key Highlights | Links |
 | :--- | :--- | :--- | :---: |
+| **ThaiTax Assistant** | Hybrid RAG · QLoRA · GGUF · FastAPI · Docker | Hybrid RAG (`BM25Plus` + BGE-M3 in Qdrant) + QLoRA **Qwen2.5-3B** (`GGUF Q4_K_M`); **-73.5%** latency (`6.04s`), **-62%** VRAM, **100%** citation precision, deterministic math & guardrails (**115** tests + CI Eval Gate) | [Code](https://github.com/puttibenz/thai-tax-assistant) |
 | **PM2.5 Early Warning System** | Time-Series MLOps · XGBoost · SHAP · Streamlit | 8-province direct multi-horizon residual XGBoost (59 features); cuts 7-day MAE by **17%–27%** vs. diurnal baseline (1h R² **0.96**); automated daily GitHub Actions + TreeSHAP | [Code](https://github.com/puttibenz/pm2.5) · [Live Demo](https://5t4stradfd2gjqkwszcvyr.streamlit.app/) |
 | **Thai NLP Toolkit** | Deep Learning · PyTorch · FastAPI · Docker | **13.0M-param** 6-layer Pre-Norm Transformer & 32k SentencePiece BPE built from scratch (no pretrained backbone); NER F1 **0.636**, Sentiment Macro-F1 **0.644**, ~12 ms CPU p50 latency | [Code](https://github.com/puttibenz/thai-nlp-toolkit) |
 | **DealPilot AI Agents** | Multi-Agent AI · Google ADK · FastMCP · Docker | 4-agent ADK `SequentialAgent` + **4 Python FastMCP servers** (`McpToolset`) automating SDR workflows; **100%** schema compliance & **4.92/5.0** LLM-as-a-Judge style-match | [Code](https://github.com/puttibenz/dealpilot-ai-agents) |
@@ -23,8 +24,8 @@ I enjoy turning real-world data and mathematical modeling into tested, container
 ## Technical Stack
 
 - **Languages & ML:** Python, SQL, JavaScript (Node.js) · PyTorch, Scikit-learn, XGBoost, LightGBM, SciPy, SHAP, PyThaiNLP
-- **AI Agents & Serving:** Google ADK, Gemini API, MCP (FastMCP), FastAPI, Streamlit, Docker
-- **Data & MLOps:** MySQL, Selenium, Plotly, Power BI, GitHub Actions CI/CD, pytest, Google Cloud Run
+- **LLMs, RAG & Agents:** Hybrid RAG (Qdrant, BM25), QLoRA, Ollama (`GGUF`), Google ADK, Gemini API, MCP (FastMCP)
+- **Serving, Data & MLOps:** FastAPI, Streamlit, Docker, GitHub Actions CI/CD, pytest, MySQL, Selenium, Plotly, Power BI, Google Cloud Run
 
 ---
 
